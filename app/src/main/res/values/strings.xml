@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X</string>
+    <string name="tile_label">X</string>
+    <string name="tile_subtitle">Yaz</string>
+    <string name="shortcut_write_short">X\'e yaz</string>
+    <string name="shortcut_write_long">X ile yazılı sohbet</string>
+    <string name="shortcut_core_short">Zihin Çekirdeği</string>
+    <string name="shortcut_core_long">Zihin Çekirdeğini aç</string>
+</resources>

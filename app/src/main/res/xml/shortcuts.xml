@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="yaz"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_write_short"
+        android:shortcutLongLabel="@string/shortcut_write_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass="com.tobot.x.ui.ChatActivity"
+            android:targetPackage="com.tobot.x">
+            <extra
+                android:name="keyboard"
+                android:value="true" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="cekirdek"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_core_short"
+        android:shortcutLongLabel="@string/shortcut_core_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass="com.tobot.x.ui.CoreActivity"
+            android:targetPackage="com.tobot.x" />
+    </shortcut>
+</shortcuts>

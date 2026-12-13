@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#000000</color>
+    <color name="surface">#161617</color>
+    <color name="surface2">#212124</color>
+    <color name="border">#2F2F33</color>
+    <color name="text">#ECECEE</color>
+    <color name="muted">#8E8E93</color>
+    <color name="soft">#B8B8BD</color>
+    <color name="highlight">#4D5A5A5E</color>
+    <color name="icon_bg">#000000</color>
+    <color name="primary">#ECECEE</color>
+    <color name="on_primary">#0A0A0B</color>
+</resources>
