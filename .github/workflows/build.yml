@@ -15,18 +15,27 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: Zip varsa ac
+        run: |
+          shopt -s nullglob
+          for z in x-*.zip; do unzip -o -q "$z"; done
+
+      - name: Yazi tiplerini indir
+        continue-on-error: true
+        run: bash scripts/fontlari-indir.sh
+
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: İmza anahtarını hazırla
+      - name: Imza anahtarini hazirla
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
           if [ -z "$KEYSTORE_BASE64" ] || [ -z "$KEYSTORE_PASSWORD" ]; then
-            echo "::error::KEYSTORE_BASE64 ve KEYSTORE_PASSWORD secret'ları eksik. README'ye bak."
+            echo "::error::KEYSTORE secretlari eksik"
             exit 1
           fi
           echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/x.p12"
@@ -44,3 +53,4 @@ jobs:
           name: x-apk
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
+          retention-days: 7
